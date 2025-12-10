@@ -1,0 +1,85 @@
+.manage-business-container {
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.manage-business-content {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.cards-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.report-card, .active-card {
+  flex: 1 1 150px;
+  background-color: #3b82f6;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.active-card {
+  background-color: #16a34a;
+}
+
+.report-card:hover {
+  background-color: #2563eb;
+}
+
+.user-form {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.user-form input {
+  width: 100%;
+  padding: 6px;
+  margin: 5px 0 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.user-form button {
+  width: 100%;
+  padding: 8px;
+  background-color: #16a34a;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.user-form button:hover {
+  background-color: #15803d;
+}
+
+.form-message {
+  color: red;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.user-details {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+}
+
